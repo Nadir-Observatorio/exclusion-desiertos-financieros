@@ -43,8 +43,6 @@ cercano está a más de 15 minutos caminando a 3,6 km/h por la red vial.
 | Extracción reproducible de datos | [ingesta/](src/desiertos/ingesta/): Censo, CMF, BancoEstado, localizadores de bancos, OpenStreetMap; cada original con su huella sha256 |
 | Visualización web | [visor/](visor/) y [visor.py](src/desiertos/visor.py): visor estático sin cifras escritas a mano |
 | Ingeniería de software | 123 pruebas (pytest), ruff y mypy estricto en cero |
-| ArcGIS | No demostrado (sin licencia; la cartografía se hace en QGIS) |
-| Power BI | No demostrado |
 
 ## Reproducir
 
